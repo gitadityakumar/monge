@@ -8,3 +8,4 @@ overrides:
   "seroval": ">=1.6.11"
   "source-map-js": ">=1.2.2"
   "vite": ">=8.3.3"
+  "cross-spawn": ">=7.1.1"
